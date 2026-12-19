@@ -8,7 +8,7 @@ Computer Science & Engineering undergraduate building a solid foundation in prog
 - Building the mathematical and CS fundamentals toward machine learning and natural language processing
 
 ### Interests & Technical Direction
-- **Languages:** C, Java *(learning)*
+- **Languages:** C, Java
 - **Target Areas:** Applied Machine Learning, Natural Language Processing (Bengali & Low-Resource Languages), AI Engineering
 
 <!-- 
